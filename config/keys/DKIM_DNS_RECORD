@@ -1,0 +1,6 @@
+The DNS record would look something like the following:
+
+Type: TXT
+Name: dkim._domainkey
+Content:
+"v=DKIM1; h=sha256; k=rsa; s=email; " "p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqM2kOKBikY1qHGkKslvnHnrMFfqSKxHgPPx/hCgYVEuwVViYtLPjA+OBOYpIMExKosXHzlqBHKmSScyYJfNNZ7yp2G4iiLx13jXrpche4DZQWqWlfhs0DtAG8/H1FKdbajcyIPOFTQ5/gOZn8aozIqrsaM/atq2GkwxA8mzxR8moLlk7X7Xko+oE3g90LspuyQ3a/2s/vLP2Et" "WC2hWTeY/9Zk2mnag7sxCoVJcACDbqeuomuQu1v9jAqDVI38AbaQpTBrCtCV8UNRI3S3nYURdbe1mdsH76aJXbUG8dboYUfqiG2x5lQmWqCrDVItSJnzuLwZiDJaMiBc5yo03jwQIDAQAB"
